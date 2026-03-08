@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>私人日记</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="header-content">
+        <h1 class="header-title">私人日记</h1>
+        <div class="header-actions">
+          <button id="btn-memory" class="btn-icon" title="去年今日">
+            <span class="icon">📷</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <aside id="calendar-sidebar" class="sidebar">
+        <div id="calendar-container"></div>
+      </aside>
+
+      <main class="content">
+        <section id="diary-input-section" class="diary-input-section">
+          <div id="diary-input"></div>
+        </section>
+
+        <section id="timeline-section" class="timeline-section">
+          <div id="timeline"></div>
+          <div id="loading-indicator" class="loading-indicator hidden">
+            <div class="spinner"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="memory-view" class="memory-view hidden"></div>
+    <div id="image-viewer" class="image-viewer hidden"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
